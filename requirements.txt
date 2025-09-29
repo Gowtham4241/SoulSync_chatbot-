@@ -1,0 +1,11 @@
+Flask
+keras
+nltk
+numpy
+sacremoses
+sentencepiece
+spacy
+spacy-langdetect
+spacy-legacy
+spacy-loggers
+transformers
